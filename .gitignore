@@ -4,3 +4,6 @@ dist/
 *.log
 frontend/node_modules/
 frontend/.next/
+.next/
+build/
+coverage/
